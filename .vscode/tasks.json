@@ -1,0 +1,22 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "Build",
+      "type": "shell",
+      "command": "C:\\msys64\\ucrt64\\bin\\g++.exe",
+      "args": [
+        "-I", "C:\\msys64\\ucrt64\\include",
+        "-L", "C:\\msys64\\ucrt64\\lib",
+        "src/main.cpp",
+        "-o", "TankGame2.exe",
+        "-lsfml-graphics",
+        "-lsfml-window",
+        "-lsfml-system",
+        "-lsfml-audio",
+        "-std=c++17"
+      ],
+      "group": { "kind": "build", "isDefault": true }
+    }
+  ]
+}
